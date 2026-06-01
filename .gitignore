@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+
+# User prompts stay local; only sample project is tracked
+projects/*
+!projects/sample-project/
+!projects/sample-project/**
